@@ -1,0 +1,15 @@
+{
+  "name": "conta-bancaria-simples",
+  "version": "1.0.0",
+  "description": "Projeto simples de Conta Bancária com TDD em JavaScript",
+  "main": "contaBancaria.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": ["tdd", "javascript", "jest", "banco"],
+  "author": "Seu Nome",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
