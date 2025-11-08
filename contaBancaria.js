@@ -9,6 +9,8 @@ class ContaBancaria {
     }
 
     sacar(valor) {
+        if (valor <= 0) throw new Error('Valor inválido para saque');
+        if (valor > this.saldo) throw new Error('Saldo insuficiente');
         this.saldo -= valor;
     }
 }
