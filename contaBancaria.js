@@ -4,6 +4,7 @@ class ContaBancaria {
   }
 
   depositar(valor) {
+    if (valor <= 0) throw new Error('Valor inválido para depósito');
     this.saldo += valor;
   }
 }
