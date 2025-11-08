@@ -5,3 +5,8 @@ test('não deve aceitar depósito negativo', () => {
   expect(() => conta.depositar(-20)).toThrow('Valor inválido para depósito');
 });
 
+test('deve sacar corretamente', () => {
+  const conta = new ContaBancaria(200);
+  conta.sacar(50);
+  expect(conta.saldo).toBe(150);
+});
