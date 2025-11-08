@@ -15,6 +15,7 @@ class ContaBancaria {
     }
 
     consultarSaldo() {
+        console.log(`Saldo atual: R$${this.saldo}`);
         return this.saldo;
     }
 }
