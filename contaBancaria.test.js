@@ -1,4 +1,4 @@
-const ContaBancaria = require('./ContaBancaria');
+const ContaBancaria = require('./contaBancaria');
 
 test('deve depositar corretamente', () => {
   const conta = new ContaBancaria(100);
