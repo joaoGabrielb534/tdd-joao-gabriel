@@ -13,6 +13,10 @@ class ContaBancaria {
         if (valor > this.saldo) throw new Error('Saldo insuficiente');
         this.saldo -= valor;
     }
+
+    consultarSaldo() {
+        return this.saldo;
+    }
 }
 
 module.exports = ContaBancaria;
