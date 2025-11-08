@@ -15,3 +15,8 @@ test('não deve permitir sacar valor maior que o saldo', () => {
   const conta = new ContaBancaria(100);
   expect(() => conta.sacar(200)).toThrow('Saldo insuficiente');
 });
+
+test('deve retornar o saldo atual', () => {
+  const conta = new ContaBancaria(300);
+  expect(conta.consultarSaldo()).toBe(300);
+});
